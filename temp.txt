@@ -1,0 +1,34 @@
+232 advanced js
+
+
+      <!-- <h1>Create your account</h1>
+      <p>
+        Sign up quickly and securely to access your dashboard and manage your
+        preferences.
+      </p>
+      <form>
+        <div class="field">
+          <label for="name">Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="John Doe"
+            required
+          />
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+        <button type="submit" class="button">Sign Up</button>
+      </form>
+      <p class="footer">
+        By signing up, you agree to our Terms of Service and Privacy Policy.
+      </p> -->
+
+      

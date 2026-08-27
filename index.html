@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <form id="signupForm" class="signup-form">
+        <h1>Create account</h1>
+        <div class="field">
+          <label for="nameInput">Name</label>
+          <input id="nameInput" name="name" type="text" placeholder="John Doe" required />
+        </div>
+        <div class="field">
+          <label for="emailInput">Email</label>
+          <input id="emailInput" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <button type="submit" class="button">Sign Up</button>
+      </form>
+
+      <section class="users-panel">
+        <div class="panel-header">
+          <h2>Users</h2>
+          <div class="actions">
+            <button onclick="loadUsers()" id="showUsersBtn" class="btn primary">Show Users</button>
+          </div>
+        </div>
+        <p id="emptyMsg" class="muted">
+            No users to display. Click "Show Users".
+          </p>
+        <div id="table-wrap" class="table-wrap">
+          <table id="usersTable" class="users-table" aria-label="Users list">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Address</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="usersTableBody">
+              <!-- Rows populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <script src="/assets/js/app.js" defer></script>
+  </body>
+</html>

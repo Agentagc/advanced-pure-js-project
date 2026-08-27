@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <form id="loginForm">
+        <h1>Welcome Back</h1>
+        <p>Log in to your account to continue.</p>
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+        <button type="submit" class="button">Log In</button>
+      </form>
+      <p class="footer">
+        Don't have an account?
+        <a
+          href="/signup.html"
+          style="color: var(--accent); text-decoration: none"
+          >Sign up</a
+        >
+      </p>
+      <button onclick="logout()" class="button" style="background: linear-gradient(135deg, #ff6b6b, #ee5a6f); margin-top: 1rem;">
+        Logout
+      </button>
+    </main>
+    <script src="/assets/js/login.js" defer></script>
+  </body>
+</html>

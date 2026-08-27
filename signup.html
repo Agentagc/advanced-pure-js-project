@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <form id="signupForm">
+        <h1>Create your account</h1>
+        <p>Sign up quickly and securely to access your dashboard.</p>
+        <div class="field">
+          <label for="nameInput">Name</label>
+          <input
+            id="nameInput"
+            name="name"
+            type="text"
+            placeholder="John Doe"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="emailInput">Email</label>
+          <input
+            id="emailInput"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+        <div class="field">
+          <label for="passwordInput">Password</label>
+          <input
+            id="passwordInput"
+            name="password"
+            type="password"
+            placeholder="Enter your password"
+            required
+          />
+        </div>
+        <button type="submit" class="button">Sign Up</button>
+      </form>
+      <p class="footer">
+        Already have an account?
+        <a
+          href="/login.html"
+          style="color: var(--accent); text-decoration: none"
+          >Log in</a
+        >
+      </p>
+    </main>
+    <script src="/assets/js/utils.js" defer></script>
+    <script src="/assets/js/signup.js" defer></script>
+  </body>
+</html>
